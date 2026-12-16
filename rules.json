@@ -1,0 +1,21 @@
+{
+  "version": "2026-12-16.2",
+  "visit": {
+    "first": { "code": "99203", "searchTerm": "ΠΡΩΤΗ ΕΠΙΣΚΕΨΗ" },
+    "followUp": { "code": "99214", "searchTerm": "ΕΠΑΝΑΛΗΠΤΙΚΗ ΕΠΙΣΚΕΨΗ" }
+  },
+  "injection": { "code": "20610", "searchTerm": "αρθροκ" },
+  "injectionUltrasound": { "code": "20611", "searchTerm": "20611" },
+  "cy280": { "code": "CY280", "searchTerm": "CY280" },
+  "needsDiagnosis": { "CY280": ["Z98.8"], "CY281": ["T10", "T12"] },
+  "reminders": ["επόμενη φορά", "next time", "του χρόνου"],
+  "phrases": [
+    { "id": "cast-removal", "label": "Αφαίρεση γαντιού", "words": "αφαίρεση/removal γαντι", "code": "29700" },
+    { "id": "strap-wrist", "label": "Επίδεση καρπού", "words": "καρπός/wrist επίδεση/strap", "code": "29260" },
+    { "id": "im-injection", "label": "Ενδομυϊκή ένεση", "words": "ενδομυική/intramuscular", "code": "96372" },
+    { "id": "strap-knee", "label": "Επίδεση γόνατος", "words": "γόνατο/knee επίδεση/strap", "code": "29530" },
+    { "id": "strap-ankle", "label": "Επίδεση ποδοκνημικής", "words": "ποδοκνημική/ankle επίδεση/strap", "code": "29540" },
+    { "id": "short-leg-splint", "label": "Κοντός μηροκνημικός νάρθηκας", "words": "μηροκνημικός κοντός", "code": "29515" },
+    { "id": "short-arm-splint", "label": "Νάρθηκας ΠΧΚ", "words": "νάρθηκας ΠΧΚ", "code": "29125" }
+  ]
+}

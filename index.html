@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims Helper for GESY</title>
+<meta name="description" content="Chrome extension that drafts GESY claims from your visit notes. Unofficial tool by drkanto.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="icon.png" alt="">
+  <span class="brand">Claims Helper for GESY</span>
+  <div class="lang"><button data-set="el" aria-pressed="true">ΕΛ</button><button data-set="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="badge" data-l="el">Ανεπίσημο εργαλείο · δεν συνδέεται με τον ΟΑΥ</span>
+    <span class="badge" data-l="en" hidden>Unofficial tool · not affiliated with the HIO</span>
+    <h1 data-l="el">Οι απαιτήσεις ΓεΣΥ ετοιμάζονται μόνες τους. Εσύ πατάς μόνο ΥΠΟΒΟΛΗ.</h1>
+    <h1 data-l="en" hidden>Your GESY claims, drafted for you. You just press ΥΠΟΒΟΛΗ.</h1>
+    <p data-l="el">Επέκταση για το Chrome που διαβάζει τις επισκέψεις των τελευταίων 7 ημερών, βρίσκει όσες δεν έχουν απαίτηση και συμπληρώνει τους κωδικούς από τις σημειώσεις σου.</p>
+    <p data-l="en" hidden>A Chrome extension that goes through your visits of the last 7 days, finds the ones without a claim, and fills in the codes from your notes.</p>
+    <a class="cta" href="#price" data-l="el">Δες την τιμή</a>
+    <a class="cta" href="#price" data-l="en" hidden>See the price</a>
+  </div>
+
+  <section>
+    <h2 data-l="el">Πώς δουλεύει</h2>
+    <h2 data-l="en" hidden>How it works</h2>
+    <ol data-l="el">
+      <li>Μπαίνεις στο portal του ΓεΣΥ όπως πάντα (κωδικός και SMS).</li>
+      <li>Ανοίγεις την επέκταση και πατάς Start.</li>
+      <li>Για κάθε επίσκεψη χωρίς απαίτηση διαβάζει το παραπεμπτικό, τη διάγνωση, τις Σημειώσεις και την Προσωπική σημείωση.</li>
+      <li>Ετοιμάζει την απαίτηση (πρώτη ή επαναληπτική επίσκεψη, εγχύσεις, επιδέσεις, νάρθηκες, τραύματα κ.ά.).</li>
+      <li>Σταματά. Ελέγχεις, πατάς ΥΠΟΒΟΛΗ εσύ, και μετά «Επόμενος ασθενής».</li>
+    </ol>
+    <ol data-l="en" hidden>
+      <li>Sign in to the GESY portal as usual (password and SMS code).</li>
+      <li>Open the extension and press Start.</li>
+      <li>For each visit without a claim it reads the referral, the diagnosis, the notes and your personal note.</li>
+      <li>It drafts the claim (first or follow-up visit, injections, strapping, splints, wounds and more).</li>
+      <li>It stops. You check it, press ΥΠΟΒΟΛΗ yourself, then "Next patient".</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2 data-l="el">Τι πρέπει να ξέρεις</h2>
+    <h2 data-l="en" hidden>Good to know</h2>
+    <ul data-l="el">
+      <li>Δεν υποβάλλει ποτέ τίποτα μόνο του. Η ευθύνη για κάθε απαίτηση είναι του γιατρού.</li>
+      <li>Τα στοιχεία των ασθενών δεν φεύγουν από τον υπολογιστή σου και δεν αποθηκεύονται πουθενά.</li>
+      <li>Οι κανόνες είναι φτιαγμένοι για ορθοπαιδική. Μπορείς να κλείσεις όσους δεν θέλεις και να προσθέσεις δικούς σου.</li>
+      <li>Χρειάζεται Google Chrome σε υπολογιστή (Windows ή Mac).</li>
+    </ul>
+    <ul data-l="en" hidden>
+      <li>It never submits anything by itself. Each doctor is responsible for every claim.</li>
+      <li>Patient data never leaves your computer and is not stored anywhere.</li>
+      <li>The rules are built for orthopaedics. You can switch off the ones you don't want and add your own.</li>
+      <li>Needs Google Chrome on a computer (Windows or Mac).</li>
+    </ul>
+  </section>
+
+  <section id="price">
+    <h2 data-l="el">Τιμή</h2>
+    <h2 data-l="en" hidden>Price</h2>
+    <div class="price">
+      <span class="amount">€30</span>
+      <span class="per" data-l="el">τον μήνα · ένας υπολογιστής ανά άδεια</span>
+      <span class="per" data-l="en" hidden>per month · one computer per license</span>
+    </div>
+    <ul data-l="el" style="margin:12px 0 18px">
+      <li>Μετά την πληρωμή λαμβάνεις κλειδί άδειας με email.</li>
+      <li>Ακυρώνεις όποτε θέλεις, χωρίς δέσμευση.</li>
+      <li>Οι ενημερώσεις των κανόνων περιλαμβάνονται.</li>
+    </ul>
+    <ul data-l="en" hidden style="margin:12px 0 18px">
+      <li>After payment you receive a license key by email.</li>
+      <li>Cancel any time, no commitment.</li>
+      <li>Rule updates are included.</li>
+    </ul>
+    <!-- BUY_URL: replace # with the Lemon Squeezy checkout link -->
+    <a class="cta" href="#" data-l="el">Αγορά</a>
+    <a class="cta" href="#" data-l="en" hidden>Buy</a>
+    <p class="note" data-l="el">Οι πληρωμές γίνονται μέσω Lemon Squeezy (τιμή με ΦΠΑ όπου ισχύει).</p>
+    <p class="note" data-l="en" hidden>Payments are handled by Lemon Squeezy (VAT included where it applies).</p>
+  </section>
+
+  <section id="refunds">
+    <h2 data-l="el">Ακύρωση και επιστροφή χρημάτων</h2>
+    <h2 data-l="en" hidden>Cancellation and refunds</h2>
+    <p data-l="el">Μπορείς να ακυρώσεις τη συνδρομή όποτε θέλεις από το link στο email της παραγγελίας. Η άδεια μένει ενεργή μέχρι το τέλος του μήνα που πλήρωσες. Αν η επέκταση δεν δουλεύει για σένα, γράψε μας μέσα σε 14 ημέρες από την πρώτη πληρωμή και θα σου επιστραφεί όλο το ποσό.</p>
+    <p data-l="en" hidden>You can cancel your subscription any time from the link in your order email. The license stays active until the end of the month you paid for. If the extension doesn't work for you, write to us within 14 days of your first payment for a full refund.</p>
+  </section>
+
+  <section id="contact">
+    <h2 data-l="el">Επικοινωνία</h2>
+    <h2 data-l="en" hidden>Contact</h2>
+    <p><a href="mailto:kantonidisk@gmail.com">kantonidisk@gmail.com</a> · drkanto</p>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 drkanto</span>
+  <a href="privacy.html" data-l="el">Πολιτική απορρήτου</a><a href="privacy.html" data-l="en" hidden>Privacy policy</a>
+  <a href="terms.html" data-l="el">Όροι χρήσης</a><a href="terms.html" data-l="en" hidden>Terms of use</a>
+  <span data-l="el">Ανεπίσημο εργαλείο. Το ΓεΣΥ είναι σύστημα του Οργανισμού Ασφάλισης Υγείας.</span>
+  <span data-l="en" hidden>Unofficial tool. GESY is run by the Health Insurance Organisation.</span>
+</div></footer>
+<script src="lang.js"></script>
+</body>
+</html>
